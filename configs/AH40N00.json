@@ -1,0 +1,53 @@
+{
+  "_comment": "NOTE: Download data separately (see README.md) and update paths below",
+  "seed": [42],
+  "rav": 2.0,
+  "model_type": "AH",
+  "max_train_val_gap": [0.05],
+  "data": [
+    {
+      "trainPath": "data/AH40N00_2000_2022_0.6_0_WILM950101_ZIMJ680103_TSAJ990101_CHOC760102_KLEP840101_v1_80_.npz",
+      "valPath": "data/AH40N00_2000_2022_0.6_0_WILM950101_ZIMJ680103_TSAJ990101_CHOC760102_KLEP840101_v1_20_.npz",
+      "testPaths": [
+        "data/AH40N00_2023_2023_0.6_0_WILM950101_ZIMJ680103_TSAJ990101_CHOC760102_KLEP840101.npz",
+        "data/AH40N00_2024_2024_0.6_0_WILM950101_ZIMJ680103_TSAJ990101_CHOC760102_KLEP840101.npz"
+      ]
+    },
+    {
+      "trainPath": "data/AH40N00_2000_2021_0.6_0_WILM950101_ZIMJ680103_TSAJ990101_CHOC760102_KLEP840101_v1_80_.npz",
+      "valPath": "data/AH40N00_2000_2021_0.6_0_WILM950101_ZIMJ680103_TSAJ990101_CHOC760102_KLEP840101_v1_20_.npz",
+      "testPaths": [
+        "data/AH40N00_2022_2022_0.6_0_WILM950101_ZIMJ680103_TSAJ990101_CHOC760102_KLEP840101.npz",
+        "data/AH40N00_2023_2023_0.6_0_WILM950101_ZIMJ680103_TSAJ990101_CHOC760102_KLEP840101.npz",
+        "data/AH40N00_2024_2024_0.6_0_WILM950101_ZIMJ680103_TSAJ990101_CHOC760102_KLEP840101.npz"
+      ]
+    },
+    {
+      "trainPath": "data/AH40N00_2000_2023_0.6_0_WILM950101_ZIMJ680103_TSAJ990101_CHOC760102_KLEP840101_v1_80_.npz",
+      "valPath": "data/AH40N00_2000_2023_0.6_0_WILM950101_ZIMJ680103_TSAJ990101_CHOC760102_KLEP840101_v1_20_.npz",
+      "testPaths": [
+        "data/AH40N00_2024_2024_0.6_0_WILM950101_ZIMJ680103_TSAJ990101_CHOC760102_KLEP840101.npz"
+      ]
+    }
+  ],
+  "layers": [
+    {
+      "filters": [320],
+      "kernel_size": [[1, 2]],
+      "dropout": [0.15],
+      "maxpooling": false,
+      "maxpool_kernel": [2, 1]
+    },
+    {
+      "filters": [196],
+      "kernel_size": [[1, 2]],
+      "dropout": [0.15],
+      "maxpooling": [false],
+      "maxpool_kernel": [2, 1]
+    },
+    {
+      "neurons": [512],
+      "dropout": [0.35]
+    }
+  ]
+}

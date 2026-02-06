@@ -1,0 +1,9 @@
+# Core dependencies
+torch>=2.0.0
+numpy>=1.21.0
+scikit-learn>=1.0.0
+
+# Note: Install PyTorch separately based on your CUDA version
+# Visit: https://pytorch.org/get-started/locally/
+# Example for CUDA 11.8:
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118

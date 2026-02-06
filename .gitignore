@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+pytorch_env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# PyTorch
+*.pth
+*.pt
+checkpoint/
+
+# Logs
+logs/
+*.log
+
+# Results
+results/*.json
+results/*.csv
+
+# Data (large files not for GitHub)
+data/
+*.npz
+*.npy
+
+# Temporary files
+*.tmp
+*.bak
+.cache/
+
+# Publication guide (Russian, not for GitHub)
+PUBLICATION_GUIDE_RU.md
+
+# Test configurations (not for GitHub)
+configs/test_*.json
+
+# Environment variables
+.env
+.env.local
