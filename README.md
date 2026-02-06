@@ -51,7 +51,7 @@ pip install -r requirements.txt
 
 ### Download Data
 
-1. Download the data archive from: **[CLOUD_STORAGE_LINK_WILL_BE_HERE]**
+1. Download the data archive from: https://drive.google.com/drive/folders/1Ms_1FPvneV2APBA7lg9UkY6Zl5YD6HgR?usp=sharing
 2. Extract the archive
 3. Create `data/` directory in project root:
    ```bash
