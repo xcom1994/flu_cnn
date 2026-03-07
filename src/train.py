@@ -350,7 +350,7 @@ def train_model(model, train_loader, val_loader, device, epochs=50, max_train_va
         avg_val_loss = val_loss / len(val_loader)
         
         # Compute train/val gap for logging and checking
-        train_val_gap = avg_train_loss - avg_val_loss
+        train_val_gap = avg_val_loss - avg_train_loss
         
         logging.info(f"Epoch {epoch+1}/{epochs}")
         logging.info(f"  Train: Loss={avg_train_loss:.4f}, Acc={train_accuracy:.2f}%")
